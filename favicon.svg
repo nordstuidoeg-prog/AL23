@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="AquaLayer horizon mark">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F2230"/>
+      <stop offset="1" stop-color="#060E16"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#AFBCC4" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#C9D4DA" stop-opacity="1"/>
+      <stop offset="1" stop-color="#AFBCC4" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="node" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#EDE7DC"/>
+      <stop offset="1" stop-color="#C9D4DA" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-30%" y="-200%" width="160%" height="500%">
+      <feGaussianBlur stdDeviation="1.4"/>
+    </filter>
+  </defs>
+  <rect x="1" y="1" width="62" height="62" rx="14" fill="url(#bg)"/>
+  <!-- faint upper layer -->
+  <rect x="17" y="22" width="30" height="1" fill="#AFBCC4" opacity="0.28"/>
+  <!-- the waterline -->
+  <rect x="9" y="33.4" width="46" height="1.4" fill="url(#line)" opacity="0.5" filter="url(#glow)"/>
+  <rect x="9" y="33.4" width="46" height="1.2" fill="url(#line)"/>
+  <circle cx="26" cy="34" r="3.4" fill="url(#node)"/>
+  <!-- faint lower layer -->
+  <rect x="20" y="45" width="24" height="1" fill="#AFBCC4" opacity="0.22"/>
+</svg>
